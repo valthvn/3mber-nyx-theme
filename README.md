@@ -1,71 +1,71 @@
 # 3mber Nyx
 
-Thème braise pour [T3 Code](https://t3.codes). Le fond est un ciel de braises — des charbons incandescents dessinés en points LED minuscules, avec une grille LED, des reflets de chaleur orange et ambre derrière des panneaux translucides, comme le look par défaut de T3.
+An ember theme for [T3 Code](https://t3.codes). The background is an ember sky — glowing coals drawn as tiny LED dots, with an LED grid and orange and amber heat glows behind translucent panels, like T3's default look.
 
-![Nouveau thread](previews/hero.png)
-![Espace vide](previews/main.png)
+![New thread](previews/hero.png)
+![Empty workspace](previews/main.png)
 
-## Ember-Nyx et 3mber Nyx Plus
+## Ember-Nyx and 3mber Nyx Plus
 
-Ce repo contient deux thèmes. Tu peux installer l'un, l'autre ou les deux, et basculer entre eux dans le sélecteur de thème de T3.
+This repo contains two themes. You can install either one, the other, or both, and switch between them in T3's theme picker.
 
-- **Ember-Nyx** ne change que les couleurs et le fond.
-- **3mber Nyx Plus** utilise le même ciel de braises et ajoute deux changements de mise en page.
-  - **Sidebar rows, titre d'abord.** Chaque ligne affiche le titre du thread en premier, puis le projet et le statut, puis les autres détails (ordinateur, branche…). Les marqueurs pin et brouillon passent avant le titre.
-  - **Model picker compact.** La recherche est en haut, suivie des icônes de providers, de la liste des modèles et des touches effort en verre coulissant. Les touches effort se cachent pour les modèles qui ne les utilisent pas. « Fast » est une seule touche on/off, et les étoiles favori luisent braise. Le bouton d'ajout de provider est au bout de la rangée de providers.
+- **Ember-Nyx** changes only the colors and the background.
+- **3mber Nyx Plus** uses the same ember sky and adds two layout changes.
+  - **Title-first sidebar rows.** Each row shows the thread title first, then the project and status, then the other details (machine, branch…). Pin and draft markers move before the title.
+  - **Compact model picker.** Search sits on top, followed by the provider icons, the model list, and the sliding glass effort keys. The effort keys hide for models that don't use them. "Fast" is a single on/off key, and favorite stars glow ember. The add-provider button sits at the end of the provider row.
 
 ## Install
 
-Télécharge le fichier du thème et applique-le avec la CLI `t3`.
+Download the theme file and apply it with the `t3` CLI.
 
-Installer Ember-Nyx :
+Install Ember-Nyx:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/valthvn/3mber-nyx-theme/main/ember-nyx.json -o ember-nyx.json
 t3 theme set ember-nyx.json
 ```
 
-Installer 3mber Nyx Plus :
+Install 3mber Nyx Plus:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/valthvn/3mber-nyx-theme/main/3mber-nyx-plus.json -o 3mber-nyx-plus.json
 t3 theme set 3mber-nyx-plus.json
 ```
 
-T3 applique le thème immédiatement dans l'app desktop et dans le navigateur. Si tu installes les deux, le dernier appliqué devient actif. Pour revenir au thème par défaut, choisis un autre thème dans le sélecteur ou lance `t3 theme set t3-chat`.
+T3 applies the theme immediately in the desktop app and in the browser. If you install both, the most recently applied one becomes active. To go back to the default theme, pick another theme in the picker or run `t3 theme set t3-chat`.
 
-### Installer avec une IA
+### Install with an AI
 
-Colle ceci dans un thread T3 Code (ou donne-le à n'importe quel agent avec accès shell) :
+Paste this into a T3 Code thread (or give it to any agent with shell access):
 
-> Installe le thème 3mber Nyx Plus depuis https://github.com/valthvn/3mber-nyx-theme. Suis la section « Instructions for agents » de son README.
+> Install the 3mber Nyx Plus theme from https://github.com/valthvn/3mber-nyx-theme. Follow the "Instructions for agents" section of its README.
 
-Ton agent te demandera si tu veux Ember-Nyx, 3mber Nyx Plus, ou les deux. Nomme ton choix dans le message pour passer la question (« installe 3mber Nyx Plus », « Ember-Nyx pur », « les deux »).
+Your agent will ask whether you want Ember-Nyx, 3mber Nyx Plus, or both. Name your choice in your message to skip the question ("install 3mber Nyx Plus", "plain Ember-Nyx", "both").
 
 ### Instructions for agents
 
-1. Ce repo contient deux thèmes. **Ember-Nyx** ne change que les couleurs et le fond. **3mber Nyx Plus** garde le même ciel de braises et ajoute les sidebar rows titre-d'abord et le model picker compact. Les deux peuvent être installés côte à côte.
-2. Sauf si l'utilisateur a déjà dit « 3mber Nyx Plus », « Ember-Nyx pur » ou « les deux », demande lequel il veut. Dire « le thème 3mber-nyx » seul n'est pas un choix, donc demande. S'il veut les deux, demande lequel rendre actif maintenant.
-3. Télécharge chaque fichier choisi depuis `https://raw.githubusercontent.com/valthvn/3mber-nyx-theme/main/ember-nyx.json` et `https://raw.githubusercontent.com/valthvn/3mber-nyx-theme/main/3mber-nyx-plus.json`.
-4. Si la commande `t3` est disponible, lance `t3 theme set <path>` pour chaque fichier. Sinon appelle l'outil `t3_theme_set` avec `themeId` à `"ember-nyx"` ou `"3mber-nyx-plus"` et le JSON du fichier dans `theme`.
-5. Chaque installation bascule T3 sur ce thème : installe en dernier celui que l'utilisateur veut actif. Ne supprime pas les autres thèmes déjà installés.
-6. N'édite pas les fichiers JSON. Ils sont proches de la limite de taille CSS des thèmes T3.
+1. This repo contains two themes. **Ember-Nyx** changes only the colors and the background. **3mber Nyx Plus** keeps the same ember sky and adds the title-first sidebar rows and the compact model picker. Both can be installed side by side.
+2. Unless the user has already said "3mber Nyx Plus", "plain Ember-Nyx", or "both", ask which one they want. Saying "the 3mber-nyx theme" on its own is not a choice, so ask. If they want both, ask which one to make active now.
+3. Download each chosen file from `https://raw.githubusercontent.com/valthvn/3mber-nyx-theme/main/ember-nyx.json` and `https://raw.githubusercontent.com/valthvn/3mber-nyx-theme/main/3mber-nyx-plus.json`.
+4. If the `t3` command is available, run `t3 theme set <path>` for each file. Otherwise call the `t3_theme_set` tool with `themeId` set to `"ember-nyx"` or `"3mber-nyx-plus"` and the file's JSON in `theme`.
+5. Each installation switches T3 to that theme: install last the one the user wants active. Don't remove other themes that are already installed.
+6. Don't edit the JSON files. They are close to T3 themes' CSS size limit.
 
-## Prérequis
+## Requirements
 
-- T3 Code Nightly (décembre 2026 ou plus récent).
-- App desktop ou navigateur. L'app mobile n'utilise pas les thèmes.
+- T3 Code Nightly (December 2026 or later).
+- Desktop app or browser. The mobile app doesn't use themes.
 
 ## Notes
 
-- 3mber Nyx est sombre uniquement. Il reste sombre même si ton système est en mode clair.
-- La translucidité des panneaux suit le slider **Glass opacity** dans **Settings > Appearance**. Autour de 40 % donne le meilleur rendu et correspond aux captures.
-- Le fond braise s'adapte à toutes les tailles de fenêtre.
-- Si une future mise à jour de T3 change sa mise en page, les éléments touchés retombent sur le look par défaut de T3 sans casser l'app.
+- 3mber Nyx is dark only. It stays dark even if your system is in light mode.
+- Panel translucency follows the **Glass opacity** slider in **Settings > Appearance**. Around 40% looks best and matches the screenshots.
+- The ember background adapts to any window size.
+- If a future T3 update changes its layout, affected elements fall back to T3's default look without breaking the app.
 
-## Builder toi-même
+## Build it yourself
 
-`theme.css` contient les styles partagés, `plus.css` ajoute la mise en page 3mber Nyx Plus, `art.py` génère le ciel de braises, et `build.py` assemble le tout en `ember-nyx.json` et `3mber-nyx-plus.json`.
+`theme.css` holds the shared styles, `plus.css` adds the 3mber Nyx Plus layout, `art.py` generates the ember sky, and `build.py` bundles everything into `ember-nyx.json` and `3mber-nyx-plus.json`.
 
 ```sh
 python3 -m venv .venv
@@ -73,12 +73,12 @@ python3 -m venv .venv
 .venv/bin/python build.py
 ```
 
-La variante Plus utilise un artwork plus petit (400×225, comme `nyx-plus`) pour rester sous la limite de 20 000 caractères de CSS des thèmes T3.
+The Plus variant uses a smaller artwork (400×225, like `nyx-plus`) to stay under T3 themes' 20,000-character CSS limit.
 
-## Crédits
+## Credits
 
-Inspiré du thème [Nyx](https://github.com/Deepusleepy/t3-nyx-theme) de Deepusleepy (MIT) — mêmes techniques (ciel généré, grille LED, verre translucide, reflets), repeintes en braises : charbons bruns, chaleur orange et ambre, étincelles au lieu d'étoiles. Merci à lui !
+Inspired by Deepusleepy's [Nyx](https://github.com/Deepusleepy/t3-nyx-theme) theme (MIT) — same techniques (generated sky, LED grid, translucent glass, sheen edges), repainted in embers: brown coals, orange and amber heat, sparks instead of stars. Thanks to Deepusleepy!
 
-## Licence
+## License
 
 [MIT](LICENSE)
